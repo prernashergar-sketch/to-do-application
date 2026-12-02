@@ -69,3 +69,21 @@ https://github.com/prernashergar-sketch/to-do-application
 Prerna Shergar
 
 B.Tech – Computer Science and Engineering (AIML)
+
+
+
+## Git Practical Assignment
+
+This project demonstrates Git and GitHub version control operations.
+
+### Git Commands
+ git clone
+ git status
+ git add
+ git commit
+ git push
+ git pull
+ git branch
+ git switch
+ git merge
+ git log
